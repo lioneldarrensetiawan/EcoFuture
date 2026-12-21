@@ -21,7 +21,7 @@ items.forEach(item => {
   });
 });
 
-const container = document.querySelector('.timeline-container');
+const container = document.querySelector('.timeline');
 container.addEventListener('mouseleave', () => {
   closeAllItems();
 });
