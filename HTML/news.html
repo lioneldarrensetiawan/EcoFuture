@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>EcoFuture - News</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #ffff;
+      margin: 0;
+      padding: 0;
+      animation: fadeIn 1s ease forwards;
+      background-image: url(../assets/bodybg2.png);
+    }
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+    header {
+      background-image: url(../assets/headerbg.png);
+      color: #ffff;
+      padding: 56px 40px;
+      border: 3px solid #0fb630;
+      border-radius: 0 20px 20px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .top {
+      background-color: #edf6ed;
+      padding: 55px 100px;
+      text-align: center;
+    }
+    .top h1{
+      font-size: 85px;
+      font-weight: 800;
+      color: #347b4d;
+      text-shadow: 3px 4px 0px #a8d5b5;
+      margin-bottom:12px;
+    }
+    .nav {
+      display: flex;
+      gap: 35px;
+      align-items: center;
+      margin-left: auto;
+    }
+    .ntext {
+      color: white;
+      font-size: 21px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .ntext:hover {
+        color: #85f18e;
+        font-size: 29px;
+        cursor:pointer;
+    }
+    .container {
+      width:96%;
+      margin: auto;
+      padding-top: 20px;
+      display: flex;
+      justify-content:center;
+      gap: 20px;
+      animation: fadeIn 1.3s ease forwards;
+    }
+    .main {
+      width:100%;
+      animation: fadeIn 1.3s ease forwards;
+    }
+    .card {
+      background: #ffff;
+      padding: 15px;
+      margin-bottom: 20px;
+      border-radius: 5px;
+      animation: fadeIn 1.3s ease forwards;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      border: 3px solid rgb(151, 151, 151);
+      border-radius: 15px;
+      box-sizing:border-box;
+    }
+    .card:hover {
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+      border: 5px solid #00994d;
+      border-radius: 16px;
+      transition: all 0.2s ease-in;
+    }
+    .card img {
+      width: 100%;
+      border-radius: 5px;
+    }
+    footer {
+      background-color: #163d29;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 13px;
+      margin-top: 70px;
+    }
+    @media (max-width: 1024px) {
+      header {
+        padding: 35px 30px;
+      }
+      .container {
+        width: 94%;
+      }
+    }
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 25px 20px;
+        text-align: center;
+      }
+      header h1 {
+        font-size: 22px;
+        padding: 10px 25px;
+      }
+      .nav {
+        gap: 20px;
+      }
+      .ntext {
+        font-size: 16px;
+      }
+      .card img {
+        height: 180px !important;
+      }
+    }
+
+
+  </style>
+</head>
+
+<body>
+
+
+<header>
+  <nav class="nav">
+    <div onclick="location.href='index.html'" class="ntext">Main</div>
+    <div onclick="location.href='Missionabt.html'" class="ntext">About us</div>
+  </nav>
+
+</header>
+<div class="container">
+
+  <div class="main">
+    <div class="top">
+      <h1>The News</h1>
+    </div>
+
+    <a href="https://www.unep.org/news-and-stories/story/world-likely-exceed-key-global-warming-target-soon-now-what?utm_source"target="_blank" style="text-decoration:none; color:inherit;">
+      <div class="card">
+        <img src="../Assets/newsbg.png"style="width:100%; height:220px; object-fit:cover; border-radius:10px;">
+        <h3>Global Warming Likely to Exceed 1.5°C</h3>
+        <p>
+          According to a UNEP report, the world is very likely to pass the 1.5°C warming threshold
+          within this decade. Even if all country pledges are met, global temperatures could still
+          rise by up to 2.5°C. Every extra 0.1°C increases the risk of climate disasters.
+        </p>
+      </div>
+    </a>
+
+
+    <a href="https://indianexpress.com/article/explained/explained-climate/africa-forests-carbon-source-10393218/?utm_source"target="_blank" style="text-decoration:none; color:inherit;">
+      <div class="card">
+        <img src="../Assets/africanews.jpg"style="width:100%; height:220px; object-fit:cover; border-radius:10px;">
+        <h3>Africa Is Now Releasing More CO₂ Than It Absorbs</h3>
+        <p>
+          Africa’s forests and savannahs have shifted from being carbon sinks to carbon sources due to
+          deforestation, fires, and human activity.
+        </p>
+      </div>
+    </a>
+
+    <a href="https://phys.org/news/2025-11-coastal-ocean-acidification-advancing-faster.html"target="_blank" style="text-decoration:none; color:inherit;">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80"style="width:100%; height:220px; object-fit:cover; border-radius:10px;">
+        <h3>Ocean Acidification Is Accelerating</h3>
+        <p>
+          Coastal waters are becoming acidic much faster than predicted, threatening coral reefs and
+          marine ecosystems.
+        </p>
+      </div>
+    </a>
+    
+    <a href="https://www.euronews.com/2026/12/16/amazon-forest-burns-on-in-para-with-most-fires-blamed-on-human-activity?"target="_blank" style="text-decoration:none; color:inherit;">
+      <div class="card">
+        <img src="../Assets/fr.jpg"style="width:100%; height:220px; object-fit:cover; border-radius:10px;">
+        <h3>Amazon Rainforest Continues to Burn</h3>
+        <p>
+          Fires continue to spread across Brazil's Amazon rainforest, with human activity responsible for many of them. 
+          The fires destroy natural habitats, release carbon emissions, and threaten wildlife.
+        </p>
+      </div>
+    </a>
+
+    <a href="https://www.afp.com/fr/node/3857181?"target="_blank" style="text-decoration:none; color:inherit;">
+      <div class="card">
+        <img src="https://images.openai.com/static-rsc-4/mYvbKk3ZnBL2JS1zdzVVZ7zk04QL4aeVDHW4sRkrhfcZ34SwI-g6oNE8_3d9mbjOAgji9AoPkHesYYEeMT5uOJ6CB41fTihV6-WVwd3NOR1b77cUM5E3MlN3Cczwv1eK-atrOq8X6ETYmwMuF6ajzHGC3WfjZVvipQ2oFZ3fMPQ?purpose=inline"style="width:100%; height:220px; object-fit:cover; border-radius:10px;">
+        <h3>Indonesia's Wildfires Burn Millions of Hectares</h3>
+        <p>
+          A new report estimates that wildfires burned more than 3.5 million hectares in Indonesia. 
+          Climate change, deforestation, and dry peatlands have made the fires worse, threatening forests and nearby communities.
+        </p>
+      </div>
+    </a>
+
+    <a href="https://www.euronews.com/2026/12/16/amazon-forest-burns-on-in-para-with-most-fires-blamed-on-human-activity?"target="_blank" style="text-decoration:none; color:inherit;">
+      <div class="card">
+        <img src="https://images.openai.com/static-rsc-4/u0OH6iM-2ra8VeNtpBCVKGFrWcusj3snD7D3O9QH0ajKYPFTYG3TJY6vMdJzXUzaEFfOA20Hl_klIh44Z7yntXcmv1VI23MjfwIm7OZezlyxKdLNNotFPJcVY9p182TJHFgRmoEgvcNK0N-TXkZEN2HY4ClmE8ElVzrTX2c-tK0?purpose=inline"style="width:100%; height:220px; object-fit:cover; border-radius:10px;">
+        <h3>2026: A Year of Environmental Challenges</h3>
+        <p>
+          Extreme heat, wildfires, floods, ocean pollution, and deforestation affected different parts of the world in 2026. 
+          Associated Press photographers documented how these environmental problems continue to affect people and nature.
+        </p>
+      </div>
+    </a>
+
+
+  </div>
+</div>
+<h2 style="text-align: center;">- More soon</h1>
+<footer>EcoFuture team - Lets innovate, Learn and take action</footer>
+</body>
+</html>

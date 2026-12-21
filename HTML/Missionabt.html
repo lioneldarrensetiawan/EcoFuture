@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>EcoFuture - aboutus / mission and vision</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: white;
+            margin: auto;
+            color: #2e2e2e;
+            animation: fadeIn 1s ease forwards
+        }
+        @keyframes fadeIn {
+            from {opacity: 0; transform: translateY(15px);}
+            to {opacity: 1; transform: translateY(0);}
+        }
+        header {
+            background-image: url("../Assets/headerbg.png");
+            background-size: cover;
+            background-position: center;
+            color: #ffff;
+            padding: 10px 54px;
+            height:130px;
+            border: 3px solid #0fb630;
+            display: flex;
+            justify-content: flex-end;
+        }
+        .nav {
+            display: flex;
+            gap: 35px;
+            align-items: center;
+        }
+        .ntext {
+            color: white;
+            font-size: 21px;
+            font-weight: bold;
+            transition: 0.3s;
+            text-decoration: none;
+        }
+
+        .ntext:hover {
+            color: #85f18e;
+            font-size: 29px;
+            cursor:pointer;
+        }
+        .top {
+            background-color: #edf6ed;
+            padding: 55px 100px;
+            text-align: center;
+        }
+        .top h1{
+            font-size: 85px;
+            font-weight: 800;
+            color: #347b4d;
+            text-shadow: 3px 4px 0px #a8d5b5;
+            margin-bottom:12px;
+        }
+        @keyframes fadeIn {
+            from {opacity: 0; transform: translateY(15px);}
+            to {opacity: 1; transform: translateY(0);}
+        }
+        .mission {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            background-color: #edf6ed;
+            padding: 30px;
+            border-radius: 12px;
+            margin-top: 40px;
+        }
+        .missiontext {
+            flex: 1;
+        }
+        .missiontext h2 {
+            color: #245c3d;
+            font-size: 27px;
+        }
+        .missiontext p {
+            color: #68776e;
+            line-height: 1.7;
+            font-size: 14px;
+        }
+        .missionimage {
+            flex: 1;
+        }
+        .missionimage img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+        .card {
+            width:300px;
+            background-color: white;
+            padding: 22px;
+            border: 2px solid #ccebce;
+            border-radius: 12px;
+            transition:transform 0.3s, box-shadow 0.3s;
+            animation:fadeIn 1.2s ease forwards;
+        }
+        .card:hover {
+            box-shadow:0 6px 12px rgba(0,0,0,0.15);
+            border:5px solid #00994d;
+            border-radius:16px;
+            transition:all 0.2s ease-in;
+        }
+        .card h3 {
+            color:#347b4d;
+            margin-top:10px;
+        }
+        .card h2 {
+            color:#347b4d;
+            margin-top:10px;
+        }
+        .card p {
+            color:#68776e;
+            font-size:14px;
+            line-height:1.7;
+            overflow-wrap: break-word;
+        }
+        .bottom {
+            background-color: #245c3d;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 40px;
+        }
+        .bottom h2 {
+            margin-top: 0;
+            color: #e8f5e9;
+        }
+        .bottom p {
+            color: #d5e9d8;
+            font-size: 14px;
+        }
+        footer {
+            background-color: #163d29;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav class="nav">
+            <a href='index.html'class="ntext">Main</a>
+            <a href='news.html'class="ntext">News</a>
+        </nav>
+    </header>
+
+
+
+    <main>
+        <div class="top">
+            <h1>About us</h1>
+        </div>
+
+        <div class="container">
+
+            <div class="card">
+                <h1>Delvino Vidya Rakman</h2>
+                <p>Gender : Male</p>
+                <p>Date Of Birth : 1 March 2012</p>
+                <p>Age : 14</p>
+                <p>Religion : Buddhis</p>
+                <p>Education : SMP Citra Kasih Citra Garden</p>
+            </div>
+
+            <div class="card">
+                <h1>Eugenio Ng</h2>
+                <p>Gender : Male</p>
+                <p>Date Of Birth : 14 May 2012</p>
+                <p>Age : 14</p>
+                <p>Religion : Buddhis</p>
+                <p>Education : SMP Citra Kasih Citra Garden</p>
+            </div>
+
+            <div class="card">
+                <h1>Lionel Darren Setiawan</h2>
+                <p>Gender : Male</p>
+                <p>Date Of Birth : 1 March 2012</p>
+                <p>Age : 14</p>
+                <p>Religion : Buddhis</p>
+                <p>Education : SMP Citra Kasih Citra Garden</p>
+            </div>
+
+        </div>
+
+
+            <div class="mission">
+                <div class="missiontext">
+                    <h2>A Better Future Starts Today</h2>
+                    <p>
+                        Our planet needs our attention.
+                        Pollution, climate change, and waste
+                        are some of the problems we face today.
+                    </p>
+
+                    <p>
+                        EcoFuture's purpose is to help people understand
+                        these problems and discover simple solutions.
+                        Even small actions can make a difference
+                        when we do them together as a community.
+                        <br><br>
+                        "Small habits. Big impact. Cleaner future."
+                    </p>
+
+                </div>
+                <div class="missionimage">
+                    <img src="../Assets/er.png">
+                </div>
+
+            </div>
+        </div>
+
+        <div class="bottom">
+            <h2>Lets make a difference today</h2>
+            <p>Better planet, better life</p>
+        </div>
+
+    </main>
+
+
+    <footer>EcoFuture team - Lets innovate, Learn and take action</footer>
+</body>
+</html>

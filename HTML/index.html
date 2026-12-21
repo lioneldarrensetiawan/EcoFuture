@@ -1,0 +1,390 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>EcoFuture</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: white;
+            margin: auto;
+            color: #2e2e2e;
+            animation: fadeIn 1s ease forwards
+        }
+        @keyframes fadeIn {
+            from {opacity: 0; transform: translateY(15px);}
+            to {opacity: 1; transform: translateY(0);}
+        }
+        header {
+            background-image: url("../Assets/headerbg.png");
+            background-size: cover;
+            background-position: center;
+            color: #ffff;
+            padding: 10px 54px;
+            height:130px;
+            border: 3px solid #0fb630;
+            display: flex;
+            justify-content: flex-end;
+        }
+        .nav {
+            display: flex;
+            gap: 35px;
+            align-items: center;
+        }
+        .ntext {
+            color: white;
+            font-size: 21px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .ntext:hover {
+            color: #85f18e;
+            font-size: 29px;
+            cursor:pointer;
+        }
+        a{
+            text-decoration: none;
+        }
+        .top {
+            background-color: #edf6ed;
+            padding: 55px 100px;
+            text-align: center;
+        }
+        .top h1{
+            font-size: 85px;
+            font-weight: 800;
+            color: #347b4d;
+            text-shadow: 3px 4px 0px #a8d5b5;
+            margin-bottom:12px;
+        }
+        .separator {
+            background-image: url("../Assets/sepbg.png");
+            background-size: cover;
+            background-position: center;
+            color: #245c3d;
+            padding: 15px;
+            margin-top:23px;
+            margin-bottom: 30px;
+            width: 98%;
+            font-size: 22px;
+            font-weight: bold;
+            border: 1.5px solid #9fc2a6;
+            border-radius: 20px;
+        }
+        .container {
+            width: 95%;
+            margin: auto;
+            padding: 30px 0;
+        }
+        .kontener {
+            display:flex;
+            gap:20px;
+            width:100%;
+            margin:auto;
+            margin-bottom:105px;
+        }
+        .card {
+            width:300px;
+            background-color: white;
+            padding: 22px;
+            border: 2px solid #ccebce;
+            border-radius: 12px;
+            transition:transform 0.3s, box-shadow 0.3s;
+            animation:fadeIn 1.2s ease forwards;
+        }
+
+        .card:hover {
+            box-shadow:0 6px 12px rgba(0,0,0,0.15);
+            border:5px solid #00994d;
+            border-radius:16px;
+            transition:all 0.2s ease-in;
+        }
+
+        .card h3 {
+            color:#347b4d;
+            margin-top:10px;
+        }
+        .card h2 {
+            color:#347b4d;
+            margin-top:10px;
+        }
+
+        .card p {
+            color:#68776e;
+            font-size:14px;
+            line-height:1.7;
+        }
+
+        .card img {
+            width:100%;
+            height:150px;
+            object-fit:cover;
+            border-radius:10px;
+            border:.1px solid #00994d;
+        }
+        .fkontener {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            width: 100%;
+            margin-bottom: 105px;
+        }
+        .fcard {
+            display: flex;
+            align-items: center;
+            width: 48%;
+            box-sizing: border-box;
+            background-color: white;
+            padding: 0;
+            border: 2px solid #ccebce;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+            animation: fadeIn 1.2s ease forwards;
+            text-align: left;
+            margin-left: 20px;
+        }
+        .fcard:hover {
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+            border: 3px solid #00994d;
+            border-radius: 16px;
+            transition: all 0.2s ease-in;
+        }
+        .fcard img {
+            width: 45%;
+            height: 220px;
+            object-fit: cover;
+            margin: 0;
+            border-radius: 0;
+        }
+        .f-text {
+            width: 55%;
+            padding: 22px;
+        }
+        .f-text h2 {
+            color: #347b4d;
+            margin: 0 0 8px 0;
+            font-size: 20px;
+        }
+        .f-text h3 {
+            color: #2e2e2e;
+            margin: 0;
+            font-size: 16px;
+            font-weight: 500;
+        }
+        .bottom {
+            background-color: #245c3d;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 40px;
+        }
+        .bottom h2 {
+            margin-top: 0;
+            color: #e8f5e9;
+        }
+        .bottom p {
+            color: #d5e9d8;
+            font-size: 14px;
+        }
+        footer {
+            background-color: #163d29;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 13px;
+        }
+        @media (max-width: 1024px) {
+            .kontener {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            .fcard {
+                width: 100%;
+                margin-left: 0;
+            }
+        }
+        @media (max-width: 600px) {
+            header {
+                padding: 10px 20px;
+                height: auto;
+                min-height: 90px;
+                justify-content: center;
+            }
+            .nav {
+                gap: 20px;
+            }
+            .ntext {
+                font-size: 16px;
+            }
+            .top {
+                padding: 35px 20px;
+            }
+            .top h1 {
+                font-size: 46px;
+            }
+            .separator {
+                width: 100%;
+                font-size: 18px;
+                box-sizing: border-box;
+            }
+            .card {
+                width: 100%;
+                box-sizing: border-box;
+            }
+            .fcard {
+                flex-direction: column;
+                width: 100%;
+                margin-left: 0;
+            }
+            .fcard img {
+                width: 100%;
+                height: 180px;
+            }
+            .f-text {
+                width: 100%;
+                box-sizing: border-box;
+            }
+        }
+
+        
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="nav">
+            <a href="#facts" class="ntext">Facts</a>
+            <a href="Missionabt.html" class="ntext">About us</a>
+            <a href="news.html" class="ntext">News</a>
+        </div>
+    </header>
+
+
+    <main>
+
+
+        <div class="top">
+            <h1>"EcoFuture"</h1>
+            <p>Find many information, ways, and news to make a difference and save the Earth</p>
+        </div>
+
+        <div class="container">
+
+
+            <div class="separator">Explore the topics</div>
+
+            <div class="kontener">
+                <a href='Co2impacts.html'class="card">
+                    <img src="../Assets/cabon.png">
+                    <h3>CO₂ impact tracker</h3>
+                    <p>See the impacts of Carbon Dioxide to our Earth</p>
+                </a>
+
+                <a href='Co2.html'class="card">
+                    <img src="../Assets/carbonw.png">
+                    <h3>CO₂ contribution</h3>
+                    <p>Look at where carbon comes from and what are their contributions</p>
+                </a>
+
+                <a href='energysaving.html'class="card">
+                    <img src="../Assets/energy.png">
+                    <h3>Energy Saving</h3>
+                    <p>Find simple ways to save electricity and use energy more efficiently.</p>
+                </a>
+
+
+                <a href='ws.html'class="card">
+                    <img src="../Assets/ws.png">
+                    <h3>Water saving</h3>
+                    <p>Learn how to manage and use water efficiently to be saved</p>
+                </a>
+
+                <a href='RE.html'class="card">
+                    <img src="../Assets/renew.png">
+                    <h3>Renewable energy</h3>
+                    <p>Look at lots of renewable energy sources to reduce the climate change impact</p>
+                </a>
+
+                <a href='SSW.html'class="card">
+                    <img src="../Assets/ssw.png">
+                    <h3>Smart waste sorting</h3>
+                    <p>Learn how to separate different types of waste and recycle them correctly.</p>
+                </a>
+            
+            </div>
+
+
+
+            <div class="separator">Interesting facts</div>
+
+
+
+            <div class="fkontener" id="facts">
+
+                <div class="fcard">
+                    <img src="../assets/trsh.jpg" alt="Trash on the beach being cleaned">
+                    <div class="f-text">
+                        <h2>Did you know?</h2>
+                        <h3>Every year, around 19–23 million tonnes of plastic waste enter lakes, rivers, and oceans, harming aquatic ecosystems.   </h3>
+                    </div>
+                </div>
+
+                <div class="fcard">
+                    <img src="../assets/food.jpg" alt="Food waste piling up">
+                    <div class="f-text">
+                        <h2>Did you know?</h2>
+                        <h3>Around 1.05 billion tonnes of food are wasted every year. Food waste also contributes to 8–10% of global greenhouse gas emissions.</h3>
+                    </div>
+                </div>
+
+                <div class="fcard">
+                    <img src="../assets/defor.jpg" alt="An aerial view of a deforestated land">
+                    <div class="f-text">
+                        <h2>Did you know?</h2>
+                        <h3>Between 2015 and 2025, approximately 10.9 million hectares of forest were lost every year through deforestation.</h3>
+                    </div>
+                </div>
+
+                <div class="fcard">
+                    <img src="../assets/no water.jpg" alt="Kid holding a bucket of water in the middle of a drought land">
+                    <div class="f-text">
+                        <h2>Did you know?</h2>
+                        <h3>As of 2022, 739 million children were exposed to high or extremely high water scarcity around the world</h3>
+                    </div>
+                </div>
+
+                <div class="fcard">
+                    <img src="../assets/renew.jpg" alt="Renewable energy sources">
+                    <div class="f-text">
+                        <h2>Did you know?</h2>
+                        <h3>That in 2024, renewable energy provided almost three-quarters of the increase in global electricity generation.</h3>
+                    </div>
+                </div>
+
+                <div class="fcard">
+                    <img src="../assets/coralgoods.jpg" alt="Trash on beach">
+                    <div class="f-text">
+                        <h2>Did you know?</h2>
+                        <h3>That even though coral reefs cover less than 1% of the ocean floor, they provide a home for around 25% of marine life.</h3>
+                    </div>
+                </div>
+                
+
+
+
+
+            </div>
+
+        </div>
+    </main>
+<footer>EcoFuture team - Lets innovate, Learn and take action</footer>
+</body>
+</html>
